@@ -13804,7 +13804,6 @@ div[style^="z-index: 999999; background-image: url(\"data:image/gif;base64,"][st
 #tabVideo > .rmedia{display:none!important}
 a[onclick="openAuc();"]{display:none!important}
 [href="https://t.me/Russia_Vs_Ukraine_War3"]{display:none!important}
-.ad-placeholder:not(#detect, #detect_ad_empire, #filter_ads_by_classname, .adsbox){display:none!important}
 div[style="position: fixed; display: block; width: 100%; height: 100%; inset: 0px; background-color: rgba(0, 0, 0, 0); z-index: 300000;"]{display:none!important}
 .ads-iframe:not([style="position: absolute; left: -10px; top: -10px;"]){display:none!important}
 [style^="position: fixed; inset: 0px; z-index: 2147483647; background-color: transparent; pointer-events: auto; cursor: auto; margin: 0px; padding: 0px; display: block;"]{display:none!important}
