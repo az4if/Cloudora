@@ -13648,6 +13648,7 @@ body > div.captcha-container > div.captcha-card{display:none!important}
 #download a[download="Unicore.zip"]{display:none!important}
 #hero + div.marquee-wrap + section#games + section#features + #download{display:none!important}
 body > .wrapper > .card-box > #step-1{display:none!important}
+div[style="text-align:center;"]:has(> a[href="#"][onclick^="var t=document.getElementById('installCode');"], > a[href="#"][onclick^="var t=document.getElementById('crackCode');"]){display:none!important}
 [href*="/afu.php"]{display:none!important}
 a[href^="https://syndication.exdynsrv.com/splash.php"]{display:none!important}
 .aff-content-col{display:none!important}
