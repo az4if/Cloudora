@@ -1298,6 +1298,7 @@
 #adsLREC{display:none!important}
 #adsLeft{display:none!important}
 #adsLinkFooter{display:none!important}
+#adsMiddle{display:none!important}
 #adsMobileFixed{display:none!important}
 #adsMpu{display:none!important}
 #adsPanel{display:none!important}
@@ -12797,6 +12798,7 @@ DFP-AD{display:none!important}
 [href^="https://aads.com/campaigns/"]{display:none!important}
 [href^="https://ad.admitad.com/"]{display:none!important}
 [href^="https://ad1.adfarm1.adition.com/"]{display:none!important}
+[href^="https://affil.trezor.io"]{display:none!important}
 [href^="https://affiliate.fastcomet.com/"] > img{display:none!important}
 [href^="https://antiagingbed.com/discount/"] > img{display:none!important}
 [href^="https://ap.octopuspop.com/click/"] > img{display:none!important}
